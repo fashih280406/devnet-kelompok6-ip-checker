@@ -37,3 +37,4 @@ Setiap push dan Pull Request menjalankan GitHub Actions di `.github/workflows/ci
 - Fashih Nur Huda — Scrum Leader dan Lead Developer
 - Muhammad Habibie Fatonah — Developer
 - Racita Jasmine Puteri Evan — Product Owner dan Tester
+Catatan: input alamat IP divalidasi sebagai IPv4/IPv6 sebelum dikirim ke REST API.
